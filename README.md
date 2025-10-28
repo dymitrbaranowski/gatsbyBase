@@ -97,3 +97,7 @@ Looking for more guidance? Full documentation for Gatsby lives [on the website](
 The fastest way to combine your favorite tools and APIs to build the fastest sites, stores, and apps for the web. And also the best place to build, deploy, and host your Gatsby sites.
 
 <!-- AUTO-GENERATED-CONTENT:END -->
+
+//Source: https://www.gatsbyjs.com/docs/tutorial/getting-started/part-0/#gatsby-cli
+
+//https://www.youtube.com/watch?v=3eDIGpNjd1o&list=PLtL3lrXPn2rVMcj6AqXntvxOajp94Cogk&index=5
