@@ -1,5 +1,5 @@
 import * as React from "react"
-import { Link, graphql } from "gatsby"
+import { Link, graphql, useStaticQuery } from "gatsby"
 import { StaticImage, GatsbyImage, getImage } from "gatsby-plugin-image"
 
 import Layout from "../components/layout"
@@ -131,6 +131,7 @@ export const query = graphql`
           image {
             childrenImageSharp {
               gatsbyImageData(
+                layout: FIXED
                 width: 200
                 formats: [AUTO, AVIF]
                 placeholder: BLURRED
