@@ -16,6 +16,7 @@ module.exports = {
     blog: "My Super Blog",
   },
   plugins: [
+    `gatsby-transformer-remark`,
     `gatsby-plugin-image`,
     {
       resolve: `gatsby-source-filesystem`,
