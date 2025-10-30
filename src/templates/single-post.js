@@ -7,7 +7,7 @@ import { graphql } from "gatsby"
 
 const SinglePost = ({ data }) => {
   const { html } = data.markdownRemark
-  const { title, url, category, image } = data.markdownRemark.frontmatter
+  const { title, image } = data.markdownRemark.frontmatter
   const imageData = getImage(image)
 
   return (
