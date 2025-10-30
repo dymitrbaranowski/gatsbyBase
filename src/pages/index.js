@@ -50,11 +50,7 @@ export const query = graphql`
           url
           image {
             childImageSharp {
-              gatsbyImageData(
-                width: 200
-                formats: [AUTO, AVIF]
-                placeholder: BLURRED
-              )
+              gatsbyImageData(width: 200, formats: [AUTO], placeholder: BLURRED)
             }
           }
         }
